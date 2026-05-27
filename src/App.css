@@ -1,0 +1,141 @@
+  @media (max-width: 1024px) {
+    .container{
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  height: 60px;
+  background-color: #be1a43;
+  padding: 20px;
+  text-align: center;
+
+}
+
+body{
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to left, #265b97, #be1a43);
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pokedex {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pokedex h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.pokedex input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #000000;
+  outline: none;
+  font-size: 16px;
+}
+
+.pokedex input:focus {
+  border: 1px solid #4facfe;
+}
+
+.pokedex button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #be1a43;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+
+.pokedex button:hover {
+  background-color: #265b97;
+}
+
+.pokedex button.a {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: rgb(255, 255, 255);
+  border: 1px solid #000000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pokedex button.a:hover {
+  background-color: #000000;
+}
+
+.pokemon-result {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  border: 1px solid #000000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+img {
+  display: block;
+  margin: 0 auto 20px;
+  width: 150px;
+}
+
+.pokedex button.s{
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #81868b;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pokedex button.s:hover {
+  background-color: #ce9f49;
+}
+
+.footer {
+  width: 100%;
+  height: 60px;
+  background-color: #265b97;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+}
